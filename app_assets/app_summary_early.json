@@ -1,0 +1,10 @@
+{
+  "data_version": "early",
+  "feature_count": 30,
+  "numeric_feature_count": 30,
+  "categorical_feature_count": 0,
+  "model_path": "C:\\Users\\Owen\\Documents\\Hertsfordshire\\Projects\\academic planning\\model_artifacts\\best_model_early.joblib",
+  "template_csv": "C:\\Users\\Owen\\Documents\\Hertsfordshire\\Projects\\academic planning\\app_assets\\student_input_template_early.csv",
+  "feature_schema_csv": "C:\\Users\\Owen\\Documents\\Hertsfordshire\\Projects\\academic planning\\app_assets\\feature_schema_early.csv",
+  "demo_batch_predictions_csv": "C:\\Users\\Owen\\Documents\\Hertsfordshire\\Projects\\academic planning\\app_assets\\demo_batch_with_predictions_early.csv"
+}

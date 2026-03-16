@@ -1,0 +1,5 @@
+model,accuracy,macro_f1,weighted_f1,dropout_recall
+Logistic Regression,0.696,0.6562,0.7127,0.662
+Random Forest,0.7254,0.6487,0.7167,0.7077
+Gradient Boosting,0.7311,0.6369,0.7131,0.7254
+Decision Tree,0.6531,0.6264,0.6788,0.6092
